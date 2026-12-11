@@ -1,0 +1,16 @@
+# Build output (Maven and scripts/test.sh)
+target/
+*.class
+
+# Editors and OS files
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+.DS_Store
+
+# Local environment
+.env
+.env.*

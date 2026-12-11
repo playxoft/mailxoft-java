@@ -1,0 +1,5 @@
+# JitPack builds with Java 8 unless told otherwise; the library needs Java 11 or newer.
+jdk:
+  - openjdk17
+install:
+  - mvn -B install -DskipTests
